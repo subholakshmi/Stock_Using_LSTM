@@ -2,6 +2,9 @@
 
 A time series forecasting project that uses Long Short-Term Memory (LSTM) neural networks to predict stock market prices. This implementation focuses on Apple Inc. (AAPL) stock data over a 5-year period.
 
+Kaggle Link: 
+https://www.kaggle.com/datasets/iveeaten3223times/massive-yahoo-finance-dataset/data
+
 ## Overview
 
 This project demonstrates the application of deep learning techniques for financial time series prediction. It uses a multi-layer LSTM architecture to learn patterns from historical stock prices and forecast future values.
